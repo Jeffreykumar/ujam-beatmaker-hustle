@@ -75,3 +75,4 @@ Patterns can be exported as MIDI from any pad or the pattern view and imported i
 Ujam, Beatmaker, and Hustle are trademarks or registered trademarks of their respective owner. Windows is a trademark of Microsoft Corporation. This page documents release information for the Windows edition of the plugin and is not affiliated with or endorsed by the trademark holders.
 
 <!-- m:3557c53037 -->
+
